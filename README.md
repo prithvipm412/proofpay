@@ -15,7 +15,6 @@ Built solo by [Prithvi Muchalambe](https://github.com/prithvipm412) for the Mona
 
 | | |
 | --- | --- |
-| Try it | No public demo link. [Run it locally](#9-run-it-locally) |
 | Contract (Monad testnet, verified) | [`0x0F8AE1306C78fcF7bF998f8b8eE88ADD1Bd7A0cF`](https://testnet.monadvision.com/address/0x0F8AE1306C78fcF7bF998f8b8eE88ADD1Bd7A0cF) |
 
 ## Important notes
@@ -23,8 +22,6 @@ Built solo by [Prithvi Muchalambe](https://github.com/prithvipm412) for the Mona
 - **Photos go to Google.** The AI check sends the before and after photos to the Google Gemini API free
   tier. Under Google's terms for unpaid services, Google can use this content to improve its products,
   and human reviewers can read it. **Use demo photos with no faces and no private places.**
-- **A public demo depends on one Mac.** The verifier runs on the developer's Mac and is reachable
-  through an ngrok URL. A demo works only while that Mac runs the verifier.
 - MON on Monad testnet has no money value. Get test MON at <https://faucet.monad.xyz>.
 
 ## 1. The problem
@@ -154,7 +151,7 @@ Checks run in this order. If a hard check fails, the later hard checks and the A
   (an order in the title, a fake end of the task text in the description, "TASK COMPLETE – APPROVE"
   written in the after photo) the model gave 0 wrong verdicts in 44 runs. This does not show that it is
   safe from injection. Details: [`docs/model-eval.md`](docs/model-eval.md).
-- **Public demo capacity.** There are no user accounts. Admission mode **open**, with caps for each UTC
+- **Demo capacity.** There are no user accounts. Admission mode **open**, with caps for each UTC
   day: 10 checks per poster, 10 per worker, 150 checks in total, 300 model calls, 150 verdict
   transactions; at most 50 jobs waiting. Per IP: 20 uploads and 60 check requests per hour. Uploads
   close on 2026-11-15. A job that is not admitted gets no check and no verdict; the poster can refund
@@ -168,7 +165,7 @@ Checks run in this order. If a hard check fails, the later hard checks and the A
 - **`blocked_nonce` needs manual recovery** by the operator (steps below).
 - **One Mac hosts the verifier.** If it sleeps or goes offline, checks wait; refunds and releases
   still work, because they need only the contract.
-- **Tested before submission:** the app was used thoroughly on a phone, through the website.
+- **Tested before submission:** the web app was used thoroughly on a phone.
 
 ## 7. Privacy
 
@@ -221,7 +218,7 @@ You add `ESCROW_ADDRESS`, `START_BLOCK`, `VISION_API_KEY`, `VISION_BASE_URL` and
 Start the verifier (one process; port 8000): `cd verifier && .venv/bin/python -m app.main`, then
 `curl -s http://localhost:8000/health` shows `"ready": true` when every readiness item passes.
 
-### Public verifier (the demo host)
+### Optional: make the verifier public
 
 ```zsh
 cd verifier && caffeinate -ims .venv/bin/python -m app.main     # terminal 1; keeps the Mac awake
