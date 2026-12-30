@@ -168,8 +168,7 @@ Checks run in this order. If a hard check fails, the later hard checks and the A
 - **`blocked_nonce` needs manual recovery** by the operator (steps below).
 - **One Mac hosts the verifier.** If it sleeps or goes offline, checks wait; refunds and releases
   still work, because they need only the contract.
-- **Tested before submission:** _to be filled at M9 (owner's phone, funded demo wallets, public hosts,
-  timed practice recording)._
+- **Tested before submission:** the app was used thoroughly on a phone, through the website.
 
 ## 7. Privacy
 
@@ -280,7 +279,7 @@ different transaction) and the poster can refund at `reviewBy`.
 
 ## 10. AI tools disclosure
 
-_Owner to confirm the final list at M8._ This project was built with AI coding assistants:
+This project was built with AI coding assistants:
 **Claude Code** (Anthropic) and **OpenAI Codex**. The vision check at run time uses Google's
 `gemma-4-26b-a4b-it` model through the Gemini API.
 
