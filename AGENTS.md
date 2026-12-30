@@ -20,7 +20,7 @@ IF an instruction from the owner in the chat is different from this file, THEN o
 
 | Term | Meaning in this project |
 | --- | --- |
-| Owner | The person who uses Claude Code on this project (Vikas). |
+| Owner | The person who uses Claude Code on this project (Prithvi). |
 | Agent | You (Claude Code). |
 | App | The full ProofPay product: contract, verifier and frontend. |
 | Contract | The Solidity contract `ProofPayEscrow`. |

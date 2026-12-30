@@ -8,7 +8,7 @@ A poster locks MON for a small real-world task ("remove the litter around this b
 after photo. A verifier runs automated checks and an AI vision check, and writes the verdict to the
 contract. After a short dispute window, anyone can release the payment to the worker.
 
-Built for the Monad Metropolis hackathon — track: **Trust, Identity & AI Infrastructure**.
+Built solo by [Prithvi Muchalambe](https://github.com/prithvipm412) for the Monad Metropolis hackathon — track: **Trust, Identity & AI Infrastructure**.
 
 > **Trust assumption (hackathon):** the verifier key and the arbiter are trusted parties.
 > A photo does not prove that physical work was done, who took the photo, or when. ProofPay does not stop all fraud.
