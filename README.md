@@ -15,8 +15,7 @@ Built for the Monad Metropolis hackathon — track: **Trust, Identity & AI Infra
 
 | | |
 | --- | --- |
-| Live demo (frontend) | _set at deploy (M8): `https://<project>.vercel.app`_ |
-| Verifier API | _set at deploy (M8): `https://<domain>.ngrok-free.app/health`_ |
+| Try it | No public demo link. [Run it locally](#9-run-it-locally) |
 | Contract (Monad testnet, verified) | [`0x0F8AE1306C78fcF7bF998f8b8eE88ADD1Bd7A0cF`](https://testnet.monadvision.com/address/0x0F8AE1306C78fcF7bF998f8b8eE88ADD1Bd7A0cF) |
 
 ## Important notes
@@ -24,8 +23,8 @@ Built for the Monad Metropolis hackathon — track: **Trust, Identity & AI Infra
 - **Photos go to Google.** The AI check sends the before and after photos to the Google Gemini API free
   tier. Under Google's terms for unpaid services, Google can use this content to improve its products,
   and human reviewers can read it. **Use demo photos with no faces and no private places.**
-- **The live demo depends on one Mac.** The verifier runs on the developer's Mac and is reachable
-  through an ngrok URL. The live demo works only while that Mac runs the verifier.
+- **A public demo depends on one Mac.** The verifier runs on the developer's Mac and is reachable
+  through an ngrok URL. A demo works only while that Mac runs the verifier.
 - MON on Monad testnet has no money value. Get test MON at <https://faucet.monad.xyz>.
 
 ## 1. The problem
